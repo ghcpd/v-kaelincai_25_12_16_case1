@@ -1,0 +1,1 @@
+# oswe-mini replacement package
