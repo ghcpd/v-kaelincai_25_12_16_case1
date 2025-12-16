@@ -1,0 +1,157 @@
+{
+  "test_cases": [
+    {
+      "id": "test_001_normal_happy_path",
+      "name": "Normal happy path - 20% discount",
+      "description": "Valid inputs: $100 with 20% discount = $80 saved",
+      "input": {
+        "original_price": 100.00,
+        "discount_rate": 0.20
+      },
+      "expected_status": 200,
+      "expected_data": {
+        "original_price": 100.00,
+        "discount_rate": 0.20,
+        "final_price": 80.00,
+        "saved_amount": 20.00
+      },
+      "test_coverage": ["happy_path", "correct_logic"]
+    },
+    {
+      "id": "test_002_high_discount",
+      "name": "High discount rate - 75% off",
+      "description": "Valid inputs: $200 with 75% discount = $50 remaining",
+      "input": {
+        "original_price": 200.00,
+        "discount_rate": 0.75
+      },
+      "expected_status": 200,
+      "expected_data": {
+        "original_price": 200.00,
+        "discount_rate": 0.75,
+        "final_price": 50.00,
+        "saved_amount": 150.00
+      },
+      "test_coverage": ["edge_case_high_discount"]
+    },
+    {
+      "id": "test_003_zero_discount_rate_validation",
+      "name": "Zero discount rate - VALIDATION ERROR (was: division by zero crash in v1)",
+      "description": "Invalid input: discount_rate=0 should return 400, NOT 500 crash",
+      "input": {
+        "original_price": 100.00,
+        "discount_rate": 0.00
+      },
+      "expected_status": 400,
+      "expected_error": {
+        "code": "VALIDATION_ERROR",
+        "message": "Invalid input parameters",
+        "details_contain": ["discount_rate", "between"]
+      },
+      "test_coverage": ["idempotency", "error_handling", "validation"],
+      "regression_fix": "v1 issue #1: ZeroDivisionError"
+    },
+    {
+      "id": "test_004_negative_discount_rate",
+      "name": "Negative discount rate - VALIDATION ERROR",
+      "description": "Invalid input: discount_rate=-0.1 should return 400",
+      "input": {
+        "original_price": 100.00,
+        "discount_rate": -0.10
+      },
+      "expected_status": 400,
+      "expected_error": {
+        "code": "VALIDATION_ERROR"
+      },
+      "test_coverage": ["validation", "edge_case"]
+    },
+    {
+      "id": "test_005_missing_discount_rate",
+      "name": "Missing discount_rate parameter - VALIDATION ERROR",
+      "description": "Invalid input: missing required field should return 400",
+      "input": {
+        "original_price": 100.00
+      },
+      "expected_status": 400,
+      "expected_error": {
+        "code": "VALIDATION_ERROR"
+      },
+      "test_coverage": ["validation", "missing_field"]
+    },
+    {
+      "id": "test_006_missing_original_price",
+      "name": "Missing original_price parameter - VALIDATION ERROR",
+      "description": "Invalid input: missing required field should return 400",
+      "input": {
+        "discount_rate": 0.20
+      },
+      "expected_status": 400,
+      "expected_error": {
+        "code": "VALIDATION_ERROR"
+      },
+      "test_coverage": ["validation", "missing_field"]
+    },
+    {
+      "id": "test_007_negative_original_price",
+      "name": "Negative original_price - VALIDATION ERROR",
+      "description": "Invalid input: original_price=-50 should return 400",
+      "input": {
+        "original_price": -50.00,
+        "discount_rate": 0.20
+      },
+      "expected_status": 400,
+      "expected_error": {
+        "code": "VALIDATION_ERROR"
+      },
+      "test_coverage": ["validation", "edge_case"]
+    },
+    {
+      "id": "test_008_discount_rate_above_max",
+      "name": "Discount rate > 0.99 - VALIDATION ERROR",
+      "description": "Invalid input: discount_rate=1.0 (100%) should return 400",
+      "input": {
+        "original_price": 100.00,
+        "discount_rate": 1.00
+      },
+      "expected_status": 400,
+      "expected_error": {
+        "code": "VALIDATION_ERROR"
+      },
+      "test_coverage": ["validation", "boundary"]
+    },
+    {
+      "id": "test_009_idempotency_key_replay_detection",
+      "name": "Idempotency - Same request with same key returns cached response",
+      "description": "Request 1 with idempotency_key=uuid1 returns result1. Request 2 with same key returns same result1 (cached), not recomputed",
+      "input": {
+        "original_price": 150.00,
+        "discount_rate": 0.30,
+        "idempotency_key": "550e8400-e29b-41d4-a716-446655440000"
+      },
+      "expected_status": 200,
+      "expected_data": {
+        "original_price": 150.00,
+        "discount_rate": 0.30,
+        "final_price": 105.00,
+        "saved_amount": 45.00
+      },
+      "subsequent_request_same_key": "Returns SAME response without recomputation",
+      "test_coverage": ["idempotency", "replay_detection", "cache"]
+    },
+    {
+      "id": "test_010_invalid_idempotency_key_format",
+      "name": "Invalid idempotency_key format - VALIDATION ERROR",
+      "description": "Invalid input: idempotency_key must be valid UUID format",
+      "input": {
+        "original_price": 100.00,
+        "discount_rate": 0.20,
+        "idempotency_key": "not-a-valid-uuid"
+      },
+      "expected_status": 400,
+      "expected_error": {
+        "code": "VALIDATION_ERROR"
+      },
+      "test_coverage": ["validation", "idempotency_key_format"]
+    }
+  ]
+}
