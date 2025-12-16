@@ -1,0 +1,34 @@
+[
+  {
+    "name": "healthy_booking",
+    "client_id": "user1",
+    "mode": "immediate",
+    "expected": "scheduled"
+  },
+  {
+    "name": "idempotency",
+    "client_id": "user2",
+    "headers": {"Idempotency-Key": "abc-123"},
+    "mode": "immediate",
+    "expected": "scheduled"
+  },
+  {
+    "name": "retry_then_success",
+    "client_id": "user3",
+    "mode": "fail_once",
+    "failures_left": 1,
+    "expected": "scheduled"
+  },
+  {
+    "name": "continuous_failure_cb",
+    "client_id": "user4",
+    "mode": "fail",
+    "expected": "retrying"
+  },
+  {
+    "name": "timeout_and_retry",
+    "client_id": "user5",
+    "mode": "delayed",
+    "expected": "retrying"
+  }
+]
