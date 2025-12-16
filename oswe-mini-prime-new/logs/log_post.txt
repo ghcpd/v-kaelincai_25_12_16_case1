@@ -1,0 +1,52 @@
+# Sample logs will be appended here when tests run
+{"timestamp": "2025-12-16 10:33:40,457", "level": "INFO", "message_id": "e125fda6-4dcb-4b11-b8b0-c84661247a29", "message": "Creating appointment appt-1"}
+{"timestamp": "2025-12-16 10:33:40,457", "level": "INFO", "message_id": "5f2b110f-22fe-4522-9f00-9173404e2d3a", "message": "Appointment appt-1 confirmed"}
+{"timestamp": "2025-12-16 10:33:40,457", "level": "INFO", "message_id": "a7715dea-1016-40a6-ba7a-339ba922fd13", "message": "Creating appointment appt-1"}
+{"timestamp": "2025-12-16 10:33:40,457", "level": "INFO", "message_id": "65521ee4-2a2d-4d67-8da9-7820b3bcf73f", "message": "Appointment appt-1 confirmed"}
+{"timestamp": "2025-12-16 10:33:40,457", "level": "INFO", "message_id": "6202e6fa-8f83-4e8a-813e-641fb5bcab75", "message": "Idempotent replay for key k-1, returning existing appt-1"}
+{"timestamp": "2025-12-16 10:33:40,457", "level": "INFO", "message_id": "5e98a242-821a-454c-8735-9d7374d36330", "message": "Creating appointment appt-2"}
+{"timestamp": "2025-12-16 10:33:41,961", "level": "INFO", "message_id": "9d29e052-c0b4-47c0-b2cb-27eadaf956fb", "message": "Appointment appt-2 confirmed"}
+{"timestamp": "2025-12-16 10:33:41,961", "level": "INFO", "message_id": "59530c42-efc2-490a-820e-da12941d8e74", "message": "Creating appointment appt-3"}
+{"timestamp": "2025-12-16 10:33:42,642", "level": "INFO", "message_id": "4419b144-9635-4e9f-9cf0-f6b94124984f", "message": "Creating appointment appt-4"}
+{"timestamp": "2025-12-16 10:33:42,642", "level": "INFO", "message_id": "c15bccd5-6d63-4341-a1fd-f7669415ac08", "message": "Appointment appt-4 confirmed"}
+{"timestamp": "2025-12-16 10:33:42,642", "level": "INFO", "message_id": "a9d7eb32-316c-4312-ab67-129f76cad92e", "message": "Creating appointment appt-4"}
+{"timestamp": "2025-12-16 10:33:42,642", "level": "INFO", "message_id": "2edc1e1d-b2f8-46bd-9696-1bf045baf60f", "message": "Appointment appt-4 confirmed"}
+{"timestamp": "2025-12-16 10:33:58,574", "level": "INFO", "message_id": "00891990-c57a-47c0-bb8f-b78cb049cf18", "message": "Creating appointment appt-1"}
+{"timestamp": "2025-12-16 10:33:58,574", "level": "INFO", "message_id": "566ceba7-5840-46e2-a7f2-0b2a1e57fa9b", "message": "Appointment appt-1 confirmed"}
+{"timestamp": "2025-12-16 10:33:58,574", "level": "INFO", "message_id": "083deb36-b09a-4216-8ee3-7f0661c90ced", "message": "Creating appointment appt-1"}
+{"timestamp": "2025-12-16 10:33:58,574", "level": "INFO", "message_id": "f6006652-eff1-4ba5-bcf3-f72228d35ce1", "message": "Appointment appt-1 confirmed"}
+{"timestamp": "2025-12-16 10:33:58,576", "level": "INFO", "message_id": "5d30534e-2b9e-43a3-be05-07db12050512", "message": "Idempotent replay for key k-1, returning existing appt-1"}
+{"timestamp": "2025-12-16 10:33:58,576", "level": "INFO", "message_id": "aab27931-66a4-4bc7-9f01-23700f9fc17d", "message": "Creating appointment appt-2"}
+{"timestamp": "2025-12-16 10:34:00,078", "level": "INFO", "message_id": "ba6f6a69-40c3-480f-b802-7b82c782afad", "message": "Appointment appt-2 confirmed"}
+{"timestamp": "2025-12-16 10:34:00,078", "level": "INFO", "message_id": "38af4a9e-8ed5-4a05-b108-8b32e01cde88", "message": "Creating appointment appt-3"}
+{"timestamp": "2025-12-16 10:34:00,685", "level": "WARNING", "message_id": "3a52d354-0c8d-4f2b-8160-5560e3201603", "message": "Calendar call failed for appt-3: RetryError[<Future at 0x1e44dcd57f0 state=finished raised CalendarError>]"}
+{"timestamp": "2025-12-16 10:34:00,694", "level": "INFO", "message_id": "270f22ef-6472-47ad-9488-534343a607af", "message": "Creating appointment appt-4"}
+{"timestamp": "2025-12-16 10:34:00,694", "level": "INFO", "message_id": "490de8e4-8007-406e-b380-d1317f9e9cc6", "message": "Appointment appt-4 confirmed"}
+{"timestamp": "2025-12-16 10:34:00,695", "level": "INFO", "message_id": "5f34a97e-e7d0-4ad9-8d18-01361fff3118", "message": "Creating appointment appt-4"}
+{"timestamp": "2025-12-16 10:34:00,695", "level": "INFO", "message_id": "d9fa41c2-7676-4783-a90b-6c06cbc0b87e", "message": "Appointment appt-4 confirmed"}
+{"timestamp": "2025-12-16 10:36:17,946", "level": "INFO", "message_id": "d2e0d59f-e769-4b90-b26b-ac5f5ddbd315", "message": "Creating appointment appt-1"}
+{"timestamp": "2025-12-16 10:36:17,946", "level": "INFO", "message_id": "39f78dec-8021-4367-87fe-c3937bd72335", "message": "Appointment appt-1 confirmed"}
+{"timestamp": "2025-12-16 10:36:17,948", "level": "INFO", "message_id": "d1a04a6d-482d-4cd7-aa9b-ef4ba3fd6ead", "message": "Creating appointment appt-1"}
+{"timestamp": "2025-12-16 10:36:17,948", "level": "INFO", "message_id": "04165cc1-5e6a-4216-a1e1-2eb4079a123a", "message": "Appointment appt-1 confirmed"}
+{"timestamp": "2025-12-16 10:36:17,948", "level": "INFO", "message_id": "25a196c4-bd27-4940-9545-e80c1a8af493", "message": "Idempotent replay for key k-1, returning existing appt-1"}
+{"timestamp": "2025-12-16 10:36:17,950", "level": "INFO", "message_id": "2ea0941b-9e02-4728-8b4c-c0b4c9f55601", "message": "Creating appointment appt-2"}
+{"timestamp": "2025-12-16 10:36:19,451", "level": "INFO", "message_id": "b059b4b0-9383-4bf7-a469-f304ecbe1b70", "message": "Appointment appt-2 confirmed"}
+{"timestamp": "2025-12-16 10:36:19,453", "level": "INFO", "message_id": "cdbdd4f0-6683-4ec2-9466-263b6b48eabc", "message": "Creating appointment appt-3"}
+{"timestamp": "2025-12-16 10:36:20,056", "level": "WARNING", "message_id": "4f406258-6fce-4c76-8945-18cccc5f4fbc", "message": "Calendar call failed for appt-3: RetryError[<Future at 0x194b3da7110 state=finished raised CalendarError>]"}
+{"timestamp": "2025-12-16 10:36:20,064", "level": "INFO", "message_id": "f7a300c9-7deb-4ee9-8300-9c73916f5e39", "message": "Creating appointment appt-4"}
+{"timestamp": "2025-12-16 10:36:20,064", "level": "INFO", "message_id": "2c0b0d02-b443-4a00-86fc-cb81c0ddcae1", "message": "Appointment appt-4 confirmed"}
+{"timestamp": "2025-12-16 10:36:20,064", "level": "INFO", "message_id": "09546ae6-65d5-44d2-9add-4bf374545725", "message": "Creating appointment appt-4"}
+{"timestamp": "2025-12-16 10:36:20,064", "level": "INFO", "message_id": "42e76170-6d86-4b33-aafb-405598dc2364", "message": "Appointment appt-4 confirmed"}
+{"timestamp": "2025-12-16 10:42:16,004", "level": "INFO", "message_id": "a33b4cd9-b27f-4e57-b6ef-20ff8d515575", "message": "Creating appointment appt-1"}
+{"timestamp": "2025-12-16 10:42:16,004", "level": "INFO", "message_id": "6fadf571-9738-4994-94fe-79d7e5f2c26b", "message": "Appointment appt-1 confirmed"}
+{"timestamp": "2025-12-16 10:42:16,009", "level": "INFO", "message_id": "0071630c-93a9-4ed8-a05e-93bfc2667983", "message": "Creating appointment appt-1"}
+{"timestamp": "2025-12-16 10:42:16,009", "level": "INFO", "message_id": "952058b2-a364-4440-863f-56a200a7aea5", "message": "Appointment appt-1 confirmed"}
+{"timestamp": "2025-12-16 10:42:16,009", "level": "INFO", "message_id": "26938fac-45e4-4518-9427-fc00af85dae1", "message": "Idempotent replay for key k-1, returning existing appt-1"}
+{"timestamp": "2025-12-16 10:42:16,014", "level": "INFO", "message_id": "4274b1ab-84c4-41e0-aa54-bf7373ac2d51", "message": "Creating appointment appt-2"}
+{"timestamp": "2025-12-16 10:42:17,514", "level": "INFO", "message_id": "d92d0c19-ad60-4f91-974a-103c7cfa5457", "message": "Appointment appt-2 confirmed"}
+{"timestamp": "2025-12-16 10:42:17,514", "level": "INFO", "message_id": "9c20972a-51d9-4914-a7ad-7e33a8ae7ead", "message": "Creating appointment appt-3"}
+{"timestamp": "2025-12-16 10:42:18,123", "level": "WARNING", "message_id": "9472d8f3-471c-4299-9744-82abec4b88a2", "message": "Calendar call failed for appt-3: RetryError[<Future at 0x12740f9cdd0 state=finished raised CalendarError>]"}
+{"timestamp": "2025-12-16 10:42:18,123", "level": "INFO", "message_id": "8ca2eddf-e360-4670-8e0b-f1c72c2354ec", "message": "Creating appointment appt-4"}
+{"timestamp": "2025-12-16 10:42:18,123", "level": "INFO", "message_id": "3ce7e7df-ce27-4df0-9fc5-b04882c6238d", "message": "Appointment appt-4 confirmed"}
+{"timestamp": "2025-12-16 10:42:18,123", "level": "INFO", "message_id": "02de5820-2b15-43b4-9b8b-79969a8a3ff0", "message": "Creating appointment appt-4"}
+{"timestamp": "2025-12-16 10:42:18,123", "level": "INFO", "message_id": "59a840a0-4d08-4a97-8f5a-3ea29bda9040", "message": "Appointment appt-4 confirmed"}
