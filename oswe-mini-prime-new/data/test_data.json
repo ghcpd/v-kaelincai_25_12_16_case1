@@ -1,0 +1,32 @@
+[
+  {
+    "name": "healthy_path",
+    "input": {"appointment_id": "appt-1", "start": "2025-12-16T09:00", "end": "2025-12-16T09:30", "user_id": "user-A"},
+    "idempotency_key": "k-1",
+    "simulate": null
+  },
+  {
+    "name": "idempotent_replay",
+    "input": {"appointment_id": "appt-1", "start": "2025-12-16T09:00", "end": "2025-12-16T09:30", "user_id": "user-A"},
+    "idempotency_key": "k-1",
+    "simulate": null
+  },
+  {
+    "name": "calendar_delay_then_outbox",
+    "input": {"appointment_id": "appt-2", "start": "2025-12-16T10:00", "end": "2025-12-16T10:30", "user_id": "user-B"},
+    "idempotency_key": "k-2",
+    "simulate": "delay"
+  },
+  {
+    "name": "calendar_failure_compensation",
+    "input": {"appointment_id": "appt-3", "start": "2025-12-16T11:00", "end": "2025-12-16T11:30", "user_id": "user-C"},
+    "idempotency_key": "k-3",
+    "simulate": "fail"
+  },
+  {
+    "name": "concurrent_create_same_id",
+    "input": {"appointment_id": "appt-4", "start": "2025-12-16T12:00", "end": "2025-12-16T12:30", "user_id": "user-D"},
+    "idempotency_key": null,
+    "simulate": null
+  }
+]
