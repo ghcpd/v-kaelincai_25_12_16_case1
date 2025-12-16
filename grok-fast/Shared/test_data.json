@@ -1,0 +1,49 @@
+{
+  "appointments": [
+    {
+      "id": "apt-001",
+      "user_id": "user-123",
+      "service_type": "consultation",
+      "datetime": "2025-12-20T10:00:00Z",
+      "duration_minutes": 60,
+      "status": "confirmed",
+      "notes": "Initial consultation"
+    },
+    {
+      "id": "apt-002",
+      "user_id": "user-456",
+      "service_type": "followup",
+      "datetime": "2025-12-21T14:00:00Z",
+      "duration_minutes": 30,
+      "status": "confirmed",
+      "notes": "Follow-up appointment"
+    },
+    {
+      "id": "apt-003",
+      "user_id": "user-789",
+      "service_type": "emergency",
+      "datetime": "2025-12-22T09:00:00Z",
+      "duration_minutes": 45,
+      "status": "confirmed",
+      "notes": "Emergency visit"
+    },
+    {
+      "id": "apt-004",
+      "user_id": "user-123",
+      "service_type": "consultation",
+      "datetime": "2025-12-23T11:00:00Z",
+      "duration_minutes": 60,
+      "status": "confirmed",
+      "notes": "Second consultation"
+    },
+    {
+      "id": "apt-005",
+      "user_id": "user-999",
+      "service_type": "consultation",
+      "datetime": "2025-12-24T16:00:00Z",
+      "duration_minutes": 60,
+      "status": "confirmed",
+      "notes": "New patient"
+    }
+  ]
+}

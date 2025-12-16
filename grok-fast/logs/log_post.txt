@@ -1,0 +1,6 @@
+# Example log output
+2025-12-16 10:00:00 INFO [req-123] Appointment booking initiated for user user-123
+2025-12-16 10:00:01 INFO [req-123] Calendar check passed
+2025-12-16 10:00:02 INFO [req-123] Appointment confirmed, id apt-001
+2025-12-16 10:01:00 INFO [req-456] Appointment booking failed due to conflict
+2025-12-16 10:01:01 ERROR [req-456] Compensation: Calendar slot released
