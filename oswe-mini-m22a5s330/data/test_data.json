@@ -1,0 +1,22 @@
+[
+  {
+    "name": "healthy-path",
+    "payload": {"original_price": 100, "discount_rate": 0.2}
+  },
+  {
+    "name": "zero-discount",
+    "payload": {"original_price": 150, "discount_rate": 0}
+  },
+  {
+    "name": "missing-param",
+    "payload": {"original_price": 100}
+  },
+  {
+    "name": "negative-discount",
+    "payload": {"original_price": 100, "discount_rate": -0.1}
+  },
+  {
+    "name": "idempotency-case",
+    "payload": {"original_price": 200, "discount_rate": 0.5, "idempotency_key": "case-123"}
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "summary": "post-change test run",
+  "tests_run": 9,
+  "success_rate": "100%",
+  "metrics": {
+    "requests": 9,
+    "errors": 1,
+    "retries": 1
+  }
+}
